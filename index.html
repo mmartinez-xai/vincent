@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Interactive biography of Vincent van Gogh featuring The Starry Night, Sunflowers, and his artistic journey">
+    <meta name="keywords" content="Van Gogh, biography, art, paintings, Starry Night, Sunflowers, post-impressionist">
+    <meta name="author" content="Van Gogh Biography App">
+    <meta name="theme-color" content="#f39c12">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Van Gogh Bio">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vincent van Gogh - Biography">
+    <meta property="og:description" content="Explore the life and works of Vincent van Gogh">
+    <meta property="og:site_name" content="Van Gogh Biography">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vincent van Gogh - Biography">
+    <meta name="twitter:description" content="Interactive biography featuring Van Gogh's famous paintings">
+
+    <title>Vincent van Gogh - Biography</title>
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f39c12'/%3E%3Ctext x='16' y='22' font-family='serif' font-size='16' font-weight='bold' text-anchor='middle' fill='white'%3EVG%3C/text%3E%3C/svg%3E">
+
+    <!-- Preload critical resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font loading with display swap for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <nav class="nav">
+            <div class="nav-brand">Van Gogh</div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#early-life" class="nav-link">Early Life</a></li>
+                <li><a href="#artistic-journey" class="nav-link">Artistic Journey</a></li>
+                <li><a href="#major-works" class="nav-link">Major Works</a></li>
+                <li><a href="#personal-struggles" class="nav-link">Personal Struggles</a></li>
+                <li><a href="#legacy" class="nav-link">Legacy</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Vincent van Gogh</h1>
+            <p class="hero-subtitle">1853 - 1890</p>
+            <p class="hero-description">Dutch post-impressionist painter who is among the most famous and influential figures in the history of Western art.</p>
+            <button class="cta-button" onclick="scrollToSection('early-life')">Explore His Life</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="early-life" class="section">
+            <div class="container">
+                <h2 class="section-title">Early Life</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">1853</div>
+                        <div class="timeline-content">
+                            <h3>Born in Groot-Zundert</h3>
+                            <p>Vincent Willem van Gogh was born on March 30, 1853, in Groot-Zundert, Netherlands. He was the eldest surviving child of Theodorus van Gogh, a minister of the Dutch Reformed Church, and Anna Cornelia Carbentus.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1869</div>
+                        <div class="timeline-content">
+                            <h3>Art Dealer Apprenticeship</h3>
+                            <p>Began working at Goupil & Cie, an art dealership in The Hague, following in the footsteps of his uncle Vincent. This early exposure to art would shape his future career.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1876</div>
+                        <div class="timeline-content">
+                            <h3>Failed Romance & Religious Calling</h3>
+                            <p>After being transferred to London and Paris, Van Gogh fell in love with his landlady's daughter, Eugénie Loyer. When she rejected his proposal, he suffered a breakdown and turned to religion.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="artistic-journey" class="section">
+            <div class="container">
+                <h2 class="section-title">Artistic Journey</h2>
+                <div class="content-grid">
+                    <div class="text-content">
+                        <h3>The Self-Taught Artist</h3>
+                        <p>Van Gogh began his artistic career in earnest around 1880. Largely self-taught, he studied art by copying prints and later by attending classes in Brussels and Antwerp. His early works were dark and somber, reflecting his own struggles.</p>
+
+                        <h3>Influence of Paris</h3>
+                        <p>In 1886, Van Gogh moved to Paris where he lived with his brother Theo. Exposure to Impressionist and Post-Impressionist artists like Monet, Renoir, and Gauguin revolutionized his style. His palette brightened significantly during this period.</p>
+
+                        <h3>The Yellow House & Arles Period</h3>
+                        <p>In 1888, Van Gogh moved to Arles in southern France, renting the "Yellow House" where he hoped to establish an artists' colony. This period produced some of his most famous works and marked his most prolific time as an artist.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="major-works" class="section">
+            <div class="container">
+                <h2 class="section-title">Major Works & Periods</h2>
+                <div class="works-grid">
+                    <div class="work-period">
+                        <h3>Early Dutch Period (1880-1885)</h3>
+                        <p>Dark, earthy tones characterized by scenes of peasants and workers. Works like "The Potato Eaters" show his early social realist tendencies.</p>
+                        <div class="work-examples">
+                            <span class="example-work">The Potato Eaters</span>
+                            <span class="example-work">Weaver</span>
+                        </div>
+                    </div>
+                    <div class="work-period">
+                        <h3>Paris Period (1886-1888)</h3>
+                        <p>Bright, colorful works influenced by Impressionism and Japanese prints. Experimented with light and color theory.</p>
+                        <div class="work-examples">
+                            <span class="example-work">Self-Portrait with Grey Felt Hat</span>
+                            <span class="example-work">Agostina Segatori</span>
+                        </div>
+                    </div>
+                    <div class="work-period">
+                        <h3>Arles Period (1888-1889)</h3>
+                        <p>His most productive period with bold colors and swirling brushstrokes. Created masterpieces like "Sunflowers" and "Starry Night."</p>
+                        <div class="work-examples">
+                            <span class="example-work">Sunflowers</span>
+                            <span class="example-work">The Starry Night</span>
+                            <span class="example-work">Vincent's Chair</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="personal-struggles" class="section">
+            <div class="container">
+                <h2 class="section-title">Personal Struggles</h2>
+                <div class="struggles-content">
+                    <div class="struggle-item">
+                        <h3>Mental Health Challenges</h3>
+                        <p>Van Gogh struggled with mental illness throughout much of his adult life. He experienced severe depression, anxiety, and what is believed to have been bipolar disorder or epilepsy.</p>
+                    </div>
+                    <div class="struggle-item">
+                        <h3>The Ear Incident</h3>
+                        <p>In December 1888, during a heated argument with Paul Gauguin, Van Gogh severed part of his own left ear. This incident marked a turning point and led to his hospitalization.</p>
+                    </div>
+                    <div class="struggle-item">
+                        <h3>Asylum & Final Years</h3>
+                        <p>Van Gogh spent time in the asylum at Saint-Rémy-de-Provence where he continued to paint despite his deteriorating mental health. His final works show remarkable creativity even as his condition worsened.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="legacy" class="section">
+            <div class="container">
+                <h2 class="section-title">Legacy</h2>
+                <div class="legacy-content">
+                    <div class="legacy-stats">
+                        <div class="stat">
+                            <span class="stat-number">2,100+</span>
+                            <span class="stat-label">Artworks Created</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">900</span>
+                            <span class="stat-label">Paintings</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">37</span>
+                            <span class="stat-label">Years of Life</span>
+                        </div>
+                    </div>
+                    <div class="legacy-text">
+                        <p>Despite selling only one painting during his lifetime, Van Gogh's work has had an enormous impact on modern art. His bold use of color, dramatic brushstrokes, and emotional intensity influenced Expressionism, Fauvism, and abstract art movements.</p>
+                        <p>Today, his paintings are among the most expensive ever sold, with "Portrait of Dr. Gachet" selling for $82.5 million in 1990.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Paintings</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="painting-card">
+                            <h3>The Starry Night</h3>
+                            <p class="painting-year">1889</p>
+                            <p class="painting-description">One of Van Gogh's most recognizable works, painted during his stay at the asylum in Saint-Rémy.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="painting-card">
+                            <h3>Sunflowers</h3>
+                            <p class="painting-year">1888</p>
+                            <p class="painting-description">A series of still life paintings created in Arles, showcasing Van Gogh's love of yellow and experimentation with color.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="painting-card">
+                            <h3>Vincent's Chair with His Pipe</h3>
+                            <p class="painting-year">1888</p>
+                            <p class="painting-description">A still life from the Yellow House period in Arles, reflecting Van Gogh's personal life and surroundings.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Van Gogh Biography. Educational content about the life and works of Vincent van Gogh.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
